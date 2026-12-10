@@ -1,1 +1,3 @@
-SELECT @@VERSION;
+
+SELECT TOP 10 *
+FROM HR.Employees;
